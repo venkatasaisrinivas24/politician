@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sridivya Muralidhar Reddy | Sarpanch Candidate</title>
+    
+    <!-- Google Fonts (English & Telugu) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;800&family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Campaign Colors */
+            --primary: #FF671F; /* Saffron */
+            --secondary: #046A38; /* Green */
+            --accent: #000088; /* Navy Blue */
+            --light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .telugu-font {
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        /* --- Navbar --- */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        .navbar-brand {
+            font-weight: 800;
+            color: var(--secondary) !important;
+            text-transform: uppercase;
+        }
+        .nav-link {
+            font-weight: 600;
+            color: #333 !important;
+            margin: 0 10px;
+        }
+        .nav-link:hover {
+            color: var(--primary) !important;
+        }
+        .btn-donate {
+            background-color: var(--primary);
+            color: white !important;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-weight: bold;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            /* Professional Background Image of Indian Village/Crowd */
+            background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.7)), url('https://images.unsplash.com/photo-1532375810709-75b1da00537c?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0 80px;
+            border-bottom: 5px solid var(--secondary);
+        }
+
+        .hero-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* --- Symbol Badge --- */
+        .symbol-card {
+            background: white;
+            border: 4px solid var(--primary);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            display: inline-block;
+            margin-top: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .symbol-icon {
+            font-size: 3.5rem;
+            color: #FFD700; /* Gold */
+            filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.3));
+        }
+
+        /* --- Image Placeholder Styling --- */
+        .candidate-img-frame {
+            position: relative;
+            z-index: 1;
+        }
+        .candidate-img-frame img {
+            border-radius: 20px;
+            box-shadow: 20px 20px 0px rgba(4, 106, 56, 0.1); /* Green shadow */
+            border: 5px solid white;
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* --- Section Styling --- */
+        .section-padding {
+            padding: 80px 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-header h5 {
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        
+        /* --- Feature Cards --- */
+        .feature-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+            border-bottom: 4px solid transparent;
+        }
+        .feature-box:hover {
+            transform: translateY(-10px);
+            border-bottom: 4px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .icon-circle {
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 103, 31, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* --- Manifesto --- */
+        .manifesto-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .check-mark {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+
+        /* --- Contact --- */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding-top: 60px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="text-warning">Kanakamamidi</span> <span style="color:var(--secondary)">Sajanapalli</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#manifesto">Manifesto</a></li>
+                    <li class="nav-item"><a class="nav-link btn-donate" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 mb-5 mb-lg-0" data-aos="fade-right">
+                    <span class="badge bg-success mb-3 px-3 py-2">Sarpanch Candidate 2024</span>
+                    <h4 class="telugu-font text-muted mb-2">🙏 ప్రియమైన గ్రామ ప్రజలారా,</h4>
+                    <h1 class="hero-title mb-3">Anthireddygari Sridivya Muralidhar Reddy</h1>
+                    <p class="hero-subtitle telugu-font">“మీ ఒక్క ఓటు — మన గ్రామ అభివృద్ధికి ప్రధాన బలం.”</p>
+                    
+                    <div class="d-flex align-items-center gap-4 mt-4">
+                        <div class="symbol-card">
+                            <i class="fas fa-ring symbol-icon"></i>
+                            <h5 class="mt-2 mb-0 fw-bold text-dark">RING (ఉంగరం)</h5>
+                            <small class="text-danger fw-bold">Sl. No: 1</small>
+                        </div>
+                        <div class="d-none d-md-block">
+                            <h3 class="fw-bold text-secondary mb-1">Vote for Progress</h3>
+                            <p class="text-muted mb-0">Vote for Transparency</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center" data-aos="fade-left">
+                    <div class="candidate-img-frame">
+                        <!-- IMPORTANT: Replace 'pics/pic.png' with your actual photo file -->
+                        <!-- Displaying a placeholder for now -->
+                        <img src="pics/pic.png" onerror="this.src='https://via.placeholder.com/450x550?text=Candidate+Photo'" alt="Candidate Photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-up">
+                    <!-- Professional Stock Image representing Village Development -->
+                    <img src="pics/pic.png" class="img-fluid rounded-4 shadow-lg" alt="Village Development">
+                </div>
+                <div class="col-lg-6 ps-lg-5" data-aos="fade-up" data-aos-delay="200">
+                    <div class="section-header text-start mb-4">
+                        <h5>About Me</h5>
+                        <h2 class="telugu-font">నా గురించి & నా సంకల్పం</h2>
+                    </div>
+                    <p class="lead text-dark">Dedicated to the holistic development of Kanakamamidi – Sajanapalli.</p>
+                    <p class="telugu-font text-muted mb-4">
+                        నేను చిన్నప్పటి నుండి మన ఊరి అభివృద్ధి కోసం పని చేస్తున్నాను. రాజకీయాలు నాకు పదవి కాదు, బాధ్యత.
+                        ప్రతి ఇంటి సమస్యను దగ్గరగా అర్థం చేసుకుని, అందరికీ సేవ చేయాలి అనే ఆలోచనతో మీ ముందుకు వచ్చాను.
+                    </p>
+                    
+                    <div class="row">
+                        <div class="col-6">
+                            <h4 class="fw-bold text-primary">100%</h4>
+                            <p class="small text-muted text-uppercase">Dedication</p>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="fw-bold text-primary">24/7</h4>
+                            <p class="small text-muted text-uppercase">Availability</p>
+                        </div>
+                    </div>
+
+                    <blockquote class="border-start border-4 border-success ps-3 mt-3 fst-italic text-secondary">
+                        “గ్రామ అభివృద్ధి అంటే – ప్రతి కుటుంబం ఎదుగుదల.”
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="section-padding" style="background-color: #f0f4f8;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h5>Our Vision</h5>
+                <h2>Development Goals (లక్ష్యాలు)</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Water -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-box">
+                        <div class="icon-circle">
+                            <i class="fas fa-faucet"></i>
+                        </div>
+                        <h4 class="mb-3 telugu-font">నీటి సమస్యల పరిష్కారం</h4>
+                        <p class="text-muted">Clean drinking water for every home (24/7) and new borewells.</p>
+                    </div>
+                </div>
+
+                <!-- Roads -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-box">
+                        <div class="icon-circle">
+                            <i class="fas fa-road"></i>
+                        </div>
+                        <h4 class="mb-3 telugu-font">రోడ్లు & లైట్లు</h4>
+                        <p class="text-muted">Laying new CC roads and ensuring street lights in every lane.</p>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-box">
+                        <div class="icon-circle">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4 class="mb-3 telugu-font">విద్య & యువత</h4>
+                        <p class="text-muted">Upgrading government schools and skill training for youth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section id="manifesto" class="section-padding bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-header" data-aos="fade-up">
+                        <h5>Manifesto</h5>
+                        <h2>My Promises (నేను చేయబోయే పనులు)</h2>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-12" data-aos="fade-up">
+                            <div class="manifesto-item">
+                                <i class="fas fa-check-circle check-mark"></i>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Infrastructure Development</h5>
+                                    <p class="telugu-font mb-0 text-muted">గ్రామంలో మౌలిక వసతుల మెరుగుదల</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+                            <div class="manifesto-item">
+                                <i class="fas fa-check-circle check-mark"></i>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Women & Farmer Welfare</h5>
+                                    <p class="telugu-font mb-0 text-muted">మహిళలు & రైతులకు ప్రత్యేక కార్యక్రమాలు</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12" data-aos="fade-up" data-aos-delay="200">
+                            <div class="manifesto-item">
+                                <i class="fas fa-check-circle check-mark"></i>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Health & Hygiene</h5>
+                                    <p class="telugu-font mb-0 text-muted">ఆరోగ్యం, పారిశుధ్యం మరియు పర్యావరణ పరిరక్షణ</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12" data-aos="fade-up" data-aos-delay="300">
+                            <div class="manifesto-item">
+                                <i class="fas fa-check-circle check-mark"></i>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Transparent Governance</h5>
+                                    <p class="telugu-font mb-0 text-muted">పారదర్శక పాలన (No Corruption)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-warning text-center">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-3">Vote for <span class="text-white bg-dark px-2">Ring 💍</span> Symbol</h2>
+            <h3 class="telugu-font mb-0">ఉంగరం గుర్తుకే మీ ఓటు - మన ఊరి భవిష్యత్తు!</h3>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-warning mb-3 fw-bold">CONTACT ME</h5>
+                    <p class="text-secondary-50">నన్ను సంప్రదించండి</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-phone-alt me-2 text-warning"></i> 99999 99999</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2 text-warning"></i> anthireddygarisridivya@gmail.com</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-warning"></i> Kanakamamidi – Sajanapalli</li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-warning mb-3 fw-bold">FOLLOW US</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-4"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <p class="small text-muted mt-3">
+                        © 2024 Anthireddygari Sridivya Muralidhar Reddy.<br>
+                        Designed for Village Development.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap & Animation Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
